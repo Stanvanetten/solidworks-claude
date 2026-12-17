@@ -11,6 +11,9 @@ Gives Claude tools to control a running SOLIDWORKS instance directly:
 | `sw_status` | Check whether SOLIDWORKS is running |
 | `sw_new_part` | Create a new Part document |
 | `sw_new_sketch_rectangle_extrude` | Sketch + Boss-Extrude a rectangle on any plane |
+| `sw_hexagon_boss_extrude` | Sketch a regular hexagon on Top Plane and Boss-Extrude it |
+| `sw_circle_cut_through_all` | Sketch a circle on Top Plane and cut through all |
+| `sw_make_hex_nut` | Create a complete DIN 934 hex nut (M4–M12) in one step |
 | `sw_rebuild` | Rebuild the active document |
 | `sw_isometric_view` | Switch to isometric view |
 | `sw_save` | Save the active document |
